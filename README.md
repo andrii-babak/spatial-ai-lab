@@ -1,23 +1,80 @@
 # spatial-ai-lab
 
-Engineering lab for my long-term path toward Spatial AI in Human Augmentation.
+A curated engineering lab for building the foundation toward Spatial AI and Human Augmentation.
 
-The goal is to build the foundation for creating XR systems that combine spatial computing, multimodal AI agents, and real-time computer vision to extend human perception, cognition, and interaction with the world.
+This repository documents my early engineering work across Python, Swift, Git, and software discipline.
 
-## Current Phase
+The long-term direction is to build XR systems that combine spatial computing, multimodal AI agents, and real-time computer vision to extend human perception, cognition, and interaction with the world.
 
-Roadmap v1. Phase 1 — Ready Player One
+## Current Focus
 
-Main focus:
-- Python
-- Swift
-- Git/GitHub
-- software engineering discipline
-- first working artifacts
+I am currently building the fundamentals:
 
-## Repository Rule
+- Python programming
+- Swift basics
+- Git and GitHub workflow
+- command-line discipline
+- clean repository structure
+- selected beginner engineering artifacts
 
-This repository is curated.
+This is an early-stage learning repository, not a finished portfolio project.
 
-It does not contain every exercise.
-It contains selected tasks, small projects, and working artifacts that show real progress.
+## Repository Structure
+
+```text
+spatial-ai-lab/
+├── README.md
+├── .gitignore
+└── roadmap-v1-phase-1-ready-player-one/
+    ├── README.md
+    ├── python/
+    │   ├── README.md
+    │   └── tasks/
+    │       └── README.md
+    └── swift/
+        ├── README.md
+        └── tasks/
+            └── README.md
+```
+
+## What Belongs Here
+
+This repository contains selected artifacts only:
+
+- Python tasks that run and can be explained line by line
+- Swift tasks that are clean enough to show publicly
+- README files that explain the structure and purpose
+- small engineering exercises connected to the roadmap
+
+## What Does Not Belong Here
+
+This repository is not a dump for every exercise.
+
+I do not commit:
+
+- broken random scripts
+- duplicate drill tasks
+- messy notes
+- private logs
+- secrets or API keys
+- files like `test.py`, `final.py`, `new.py`, or `final_final.py`
+
+## Direction
+
+The long-term path is Spatial AI in Human Augmentation:
+
+- spatial computing
+- multimodal AI agents
+- real-time computer vision
+- Apple platform engineering
+- AI applications
+- human-centered interfaces
+
+The current stage is simple: build the engineering foundation first.
+
+## Status
+
+Early Phase 1.
+
+The priority is not to look advanced.  
+The priority is to produce clean, explainable, working artifacts.
