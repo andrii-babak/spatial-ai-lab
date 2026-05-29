@@ -2,22 +2,19 @@
 
 A curated engineering lab for building the foundation toward Spatial AI and Human Augmentation.
 
-This repository documents my early engineering work across Python, Swift, Git, and software discipline.
+This repository contains selected learning artifacts, small exercises, and early engineering work in Python, Swift, Git, and software discipline.
 
-The long-term direction is to build XR systems that combine spatial computing, multimodal AI agents, and real-time computer vision to extend human perception, cognition, and interaction with the world.
+The long-term direction is to build XR systems that combine spatial computing, multimodal AI agents, and real-time computer vision to help people perceive, remember, learn, decide, and act better in the real world.
 
-## Current Focus
-
-I am currently building the fundamentals:
+## Focus Areas
 
 - Python programming
-- Swift basics
+- Swift and Apple platform basics
 - Git and GitHub workflow
 - command-line discipline
 - clean repository structure
+- technical documentation
 - selected beginner engineering artifacts
-
-This is an early-stage learning repository, not a finished portfolio project.
 
 ## Repository Structure
 
@@ -25,7 +22,7 @@ This is an early-stage learning repository, not a finished portfolio project.
 spatial-ai-lab/
 ├── README.md
 ├── .gitignore
-└── roadmap-v1-phase-1-ready-player-one/
+└── engineering-foundation/
     ├── README.md
     ├── python/
     │   ├── README.md
@@ -37,14 +34,22 @@ spatial-ai-lab/
             └── README.md
 ```
 
+## Engineering Foundation
+
+The `engineering-foundation` folder contains selected foundational work in Python and Swift.
+
+It is focused on building basic programming fluency, clean engineering habits, and explainable code before moving into backend development, AI applications, computer vision, and spatial computing.
+
 ## What Belongs Here
 
-This repository contains selected artifacts only:
+This repository contains selected, explainable engineering artifacts:
 
-- Python tasks that run and can be explained line by line
-- Swift tasks that are clean enough to show publicly
-- README files that explain the structure and purpose
-- small engineering exercises connected to the roadmap
+- Python tasks that run correctly
+- Swift tasks that are clean enough to show
+- small exercises connected to engineering fundamentals
+- README files that explain structure and purpose
+- code that can be explained line by line
+- meaningful improvements committed with clear messages
 
 ## What Does Not Belong Here
 
@@ -53,28 +58,36 @@ This repository is not a dump for every exercise.
 I do not commit:
 
 - broken random scripts
-- duplicate drill tasks
+- every tiny course exercise
+- duplicated drill tasks
 - messy notes
 - private logs
 - secrets or API keys
-- files like `test.py`, `final.py`, `new.py`, or `final_final.py`
+- files like `test.py`, `new.py`, `final.py`, `app2.swift`, or `final_final.py`
 
-## Direction
+Math notes, English practice, messy drafts, and daily logs live outside GitHub unless they become clean technical artifacts.
 
-The long-term path is Spatial AI in Human Augmentation:
+## Long-Term Direction
 
-- spatial computing
-- multimodal AI agents
-- real-time computer vision
-- Apple platform engineering
-- AI applications
-- human-centered interfaces
+The long-term direction is Spatial AI in Human Augmentation.
 
-The current stage is simple: build the engineering foundation first.
+Future work will move toward:
 
-## Status
+- backend systems with Python and FastAPI
+- SQL and PostgreSQL
+- AI applications with LLM APIs
+- structured outputs and tool calling
+- computer vision with OpenCV and PyTorch
+- SwiftUI and Apple platform apps
+- visionOS and spatial interfaces
+- AI/CV systems that support perception, memory, learning, decision-making, and action
 
-Early Phase 1.
+## Current Status
 
-The priority is not to look advanced.  
-The priority is to produce clean, explainable, working artifacts.
+This repository is in an early foundation-building stage.
+
+The current goal is not to look advanced.  
+The current goal is to produce clean, explainable, working artifacts.
+
+Good code first.  
+Fancy systems later.
