@@ -1,93 +1,39 @@
 # spatial-ai-lab
 
-A curated engineering lab for building the foundation toward Spatial AI and Human Augmentation.
+Selected engineering work created while building my software foundation for a long-term focus on Spatial AI.
 
-This repository contains selected learning artifacts, small exercises, and early engineering work in Python, Swift, Git, and software discipline.
+## Current Focus
 
-The long-term direction is to build XR systems that combine spatial computing, multimodal AI agents, and real-time computer vision to help people perceive, remember, learn, decide, and act better in the real world.
+- Python fundamentals
+- Swift fundamentals
+- CLI and Git workflows
+- readable and explainable code
 
-## Focus Areas
-
-- Python programming
-- Swift and Apple platform basics
-- Git and GitHub workflow
-- command-line discipline
-- clean repository structure
-- technical documentation
-- selected beginner engineering artifacts
-
-## Repository Structure
+## Structure
 
 ```text
-spatial-ai-lab/
+engineering-foundation/
 ├── README.md
-├── .gitignore
-└── engineering-foundation/
-    ├── README.md
-    ├── python/
-    │   ├── README.md
-    │   └── tasks/
-    │       └── README.md
-    └── swift/
-        ├── README.md
-        └── tasks/
-            └── README.md
+├── python/
+│   └── tasks/
+└── swift/
+    └── tasks/
 ```
 
-## Engineering Foundation
+## Repository Policy
 
-The `engineering-foundation` folder contains selected foundational work in Python and Swift.
+This repository contains selected learning artifacts rather than every exercise or experiment.
 
-It is focused on building basic programming fluency, clean engineering habits, and explainable code before moving into backend development, AI applications, computer vision, and spatial computing.
+Work is included when it:
 
-## What Belongs Here
+- has a clear purpose;
+- works as intended;
+- is named and structured clearly;
+- represents a useful engineering concept;
+- can be explained and modified by me.
 
-This repository contains selected, explainable engineering artifacts:
+Scratch code, temporary experiments, private notes, and daily practice stay outside this repository.
 
-- Python tasks that run correctly
-- Swift tasks that are clean enough to show
-- small exercises connected to engineering fundamentals
-- README files that explain structure and purpose
-- code that can be explained line by line
-- meaningful improvements committed with clear messages
+## Direction
 
-## What Does Not Belong Here
-
-This repository is not a dump for every exercise.
-
-I do not commit:
-
-- broken random scripts
-- every tiny course exercise
-- duplicated drill tasks
-- messy notes
-- private logs
-- secrets or API keys
-- files like `test.py`, `new.py`, `final.py`, `app2.swift`, or `final_final.py`
-
-Math notes, English practice, messy drafts, and daily logs live outside GitHub unless they become clean technical artifacts.
-
-## Long-Term Direction
-
-The long-term direction is Spatial AI in Human Augmentation.
-
-Future work will move toward:
-
-- backend systems with Python and FastAPI
-- SQL and PostgreSQL
-- AI applications with LLM APIs
-- structured outputs and tool calling
-- computer vision with OpenCV and PyTorch
-- SwiftUI and Apple platform apps
-- visionOS and spatial interfaces
-- AI/CV systems that support perception, memory, learning, decision-making, and action
-
-## Current Status
-
-This repository is in an early foundation-building stage.
-
-The current goal is not to look advanced.  
-The current goal is to produce clean, explainable, working artifacts.
-
-Good code first.  
-Fancy systems later.
+The long-term direction is Spatial AI: systems that combine software engineering, AI, computer vision, and spatial computing.
